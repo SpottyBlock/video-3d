@@ -97,3 +97,58 @@ Rank = hook strength (first 2s, odd fact stated, moving frame 1) x visual payoff
 - One idea, payoff by 20s, loopable ending.
 - US audience: US units + metric, US examples (Texas grid, dollars, miles), post timing test US evening, check geography analytics like Rawdah lesson.
 - Do not copy Zack D/Branch/Kurzgesagt look or branding. Study structure only.
+
+## Industry lane (added 2026-12-26, Mohamed preference)
+Mohamed does not know GPU topics and prefers industry: shipping, oil and gas, transmission, how electricity gets to you, sulfur. Honest ratings answer below, median first, outliers second.
+
+### Comparable channels, Dec 2026
+- Practical Engineering: 4.86M subs, 582.9M views, median recent 48 long-form 1,304,923 (vidIQ Dec 9, 2026). Transmission Towers Nov 17, 2026: 1,917,857 by Dec 9, 2.1M by Dec 21, 1M in 3 days. US Electrical Outlet 1.61M, Pressure Regulators 2.04M, Los Angeles Aqueduct 5.21M, Stopping the Unstoppable 5.68M. Typical long video about 1.4M, typical Short 658K (TubeGrade Dec 24, 2026). RPM model $4-9/1k education (RPM Pulse Nov 27, 2026, modeled, not actual).
+- Wendover Productions: 4.92M subs, 852.1M views, median last 48 long-form 1,241,070, median last 30 1.1M (vidIQ Dec 15-18, 2026). Ocean Shipping 4.7M (Nov 17, 2021), Shortages 7.8M (Jun 1, 2021), Amazon Shipping 7.8M (Jun 1, 2021, Rosetta), Logistics of Natural Gas 2.0-2.42M (Jan 30, 2025), Inland Waterways 1.1M, Hawaii Logistics 1.9M. Logistics audience CPM estimates $8-18, sponsor tier higher than entertainment (case study May 2026, estimate).
+- Half as Interesting: 2.95M subs, 828.5M views, median last 48 389,844, median last 30 372.7K, top recent 2.3M (vidIQ Dec 10-23, 2026). Shorter logistics trivia, lower median, higher frequency.
+- Real Engineering: 5.13M subs, 741.7M views, median recent 48 mixed 773,864, about 1.2M average long-form and Short (vidIQ Dec 19, 2026). Outlier A-10 19M.
+- Engineering Explained: 4.24M subs, 1.08B views, median recent 48 mixed 761,245 (vidIQ Dec 9, 2026).
+- Branch Education for contrast: 2.79M subs, median last 30 496.6K, GPU 8.06M, Microchips 12.11M. Zack D. body Shorts median recent 3.49M, top 255.87M.
+
+### Honest ceiling and expected median
+Industry long-form at scale: median about 0.8-1.4M views per video for 3-5M-sub channels, good topic 2-5M, rare outlier 7-8M shipping/shortages, transmission towers proving 2.1M in about a month. That is far below body Shorts ceiling 158-256M and below Branch chip/GPU outliers 8-12M, but industry median is steadier, evergreen, sponsor-friendly, and Mohamed actually knows transmission/power and can judge accuracy. For a new channel, expect far below incumbents at first: plan on thousands to low hundreds of thousands until one Short breaks out, not 1M median day one. Shorts industry: Practical Engineering typical Short 658K at 4.86M subs, so Shorts can work, but no Zack D. body-level 100M+ expectation. Money: long-form RPM roughly $4-9 education/engineering modeled, logistics CPM $8-18 estimates, sponsors B2B/energy/logistics/software fit better than views alone. Shorts RPM about $0.11-0.14/1k from earlier study, discovery only.
+
+Saturation: Wendover owns logistics systems, Practical Engineering owns infrastructure explainers, Real Engineering owns machines. Open lane is cinematic 3D first-person glide inside the system, one mechanism per Short, US stakes, Mohamed transmission authority. Do not copy their look, titles, or narration style.
+
+Mohamed involvement: transmission/grid/solar topics, he is expert reviewer, 10-15 min script check. Shipping/oil/gas/mining/steel/cement/water, Spotty researches script from primary sources, Mohamed only picks topic and approves final, accuracy risk managed by citing EIA/USGS/industry sources in description and avoiding plant-specific claims.
+
+### Top 30 industry topics ranked
+| # | Topic | Hook | 3D ease | Mohamed role / accuracy risk |
+|---|---|---|---|---|
+| 1 | How electricity gets to your house | Electricity made 200 miles away is in your wall right now. | Easy towers/substation/home | Expert, low risk |
+| 2 | Why transmission towers have different shapes | You can read voltage from the tower shape. | Easy | Expert, low, proven 2.1M comp |
+| 3 | Container port crane twistlock | A crane grabs 30 tons with four twists. | Easy boxes/crane | Research, low |
+| 4 | Sulfur yellow mountains | That yellow mountain is not sand. It is sulfur nobody wanted. | Easy pile/plant | Research, medium, Alberta stockpile about 11M tonnes Sep 2026 |
+| 5 | One barrel of crude becomes what | One barrel becomes gasoline, diesel, jet fuel, and sulfur. | Easy column fractions | Research, medium |
+| 6 | LNG shrinks gas 600x | Freeze gas to -260F and it shrinks 600 times. | Easy ship/tanks | Research, low, Wendover gas 2.0-2.42M |
+| 7 | Grid lockstep 60Hz | Every generator in America spins together. | Easy wave/map | Expert, low |
+| 8 | Why power lines sag | Hot lines sag, and that limits your power. | Easy catenary | Expert, low |
+| 9 | Pipeline pig | A robot pig cleans oil pipelines from inside. | Easy pipe cutaway | Research, low |
+| 10 | Oil refinery distillation tower | Sort oil by boiling point, like a giant still. | Easy tower | Research, medium |
+| 11 | Panama Canal locks lift ships | Water lifts a ship 85 feet, no pumps. | Easy locks | Research, low |
+| 12 | Bulk carrier / grain ship loading | A ship swallows a trainload of grain. | Easy conveyor/hold | Research, low |
+| 13 | Steel blast furnace | Add carbon, then burn most of it back out. | Med furnace | Research, medium |
+| 14 | Cement kiln 1450C | Concrete starts as rock burned hotter than lava. | Easy rotating kiln | Research, medium |
+| 15 | Copper mine to wire | Your house wire started as a mountain. | Med mine/trucks | Research, medium |
+| 16 | Lithium brine / hard rock | EV batteries start in salt flats or rock. | Easy ponds | Research, medium |
+| 17 | Water treatment plant | River water to drinking water in hours. | Easy tanks/filters | Research, low |
+| 18 | Wastewater treatment | What happens after you flush, city scale. | Easy basins | Research, low |
+| 19 | Dam hydroelectric | Falling water spins a city. | Easy dam/turbine | Expert adjacent, low |
+| 20 | Nuclear cooling tower | That white cloud is just water vapor. | Easy tower/steam | Research, medium |
+| 21 | Solar farm interconnection queue | Built solar farms wait years to plug in. | Easy panels/substation | Expert, low |
+| 22 | Battery storage grid | A battery the size of a warehouse saves the grid at sunset. | Easy containers | Expert, low |
+| 23 | Freight train distributed power | Locomotives in the middle push and pull. | Easy train | Research, low |
+| 24 | Intermodal container journey | One box, ship train truck, never opened. | Easy map/box | Research, low |
+| 25 | Oil tanker double hull / ballast | Empty oil tankers carry water on purpose. | Easy hull cutaway | Research, medium |
+| 26 | Fracking horizontal well | Drill down, then sideways for miles. | Easy well path | Research, high, political |
+| 27 | Offshore platform / subsea well | Oil from a mile under the ocean. | Med platform | Research, medium |
+| 28 | Ammonia fertilizer plant | Air becomes fertilizer that feeds half of humanity. | Med plant | Research, medium |
+| 29 | Sulfuric acid, most made chemical | The most made chemical on Earth starts with sulfur. | Easy tanks | Research, medium |
+| 30 | Rare earth separation | One magnet needs a chemical maze. | Med tanks | Research, high |
+
+First industry slate: electricity to house, tower shapes, sulfur mountain, container crane, one barrel crude, LNG 600x. Each 30-40s Short, winners expanded long-form.
+Sources: https://vidiq.com/youtube-stats/channel/@practicalengineeringchannel/videos/ https://vidiq.com/youtube-stats/channel/@wendoverproductions/videos/ https://vidiq.com/youtube-stats/channel/@halfasinteresting/ https://vidiq.com/youtube-stats/channel/@realengineering/videos/ https://vidiq.com/youtube-stats/channel/@engineeringexplained/videos/ https://rosetta.to/u/wendoverproductions/topic/supply-chain https://rpmpulse.app/channel/practical-engineering-earnings/
