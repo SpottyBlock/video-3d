@@ -152,3 +152,72 @@ Mohamed involvement: transmission/grid/solar topics, he is expert reviewer, 10-1
 
 First industry slate: electricity to house, tower shapes, sulfur mountain, container crane, one barrel crude, LNG 600x. Each 30-40s Short, winners expanded long-form.
 Sources: https://vidiq.com/youtube-stats/channel/@practicalengineeringchannel/videos/ https://vidiq.com/youtube-stats/channel/@wendoverproductions/videos/ https://vidiq.com/youtube-stats/channel/@halfasinteresting/ https://vidiq.com/youtube-stats/channel/@realengineering/videos/ https://vidiq.com/youtube-stats/channel/@engineeringexplained/videos/ https://rosetta.to/u/wendoverproductions/topic/supply-chain https://rpmpulse.app/channel/practical-engineering-earnings/
+
+## Environmental / earth / how the world works lane (added 2026-12-26)
+Mohamed: environmental stuff, Siberia/Yakutia cinematic test already made. Framing is how the world works, mechanism first, not lecture, not pure tour.
+
+### Comparable channels, Dec 2026
+- Practical Engineering 4.86M subs, median recent long-form 1.30M; Wendover 4.92M, median 1.1-1.24M. These are industry/systems, not pure environment.
+- MinuteEarth 3.35M, typical long-form about 440K, median recent mixed uploads 149.6K (vidIQ Dec 10, 2026).
+- Real Science 2.09M, median last 30 mixed 248K, older long-form often 1M+, biology hooks beat pure earth.
+- Atlas Pro 1.28M, typical long-form about 145K, average recent long-form 251K, Geography of the Sahara 566K Mar 13, 2026 best recent, Atlas of Rainforests 222K Oct 31, 2026.
+- Geography Now 3.94M, median recent mixed about 60-110K, weak current long-form pull.
+- Our Changing Climate 554K, typical long-form about 46K, lifetime 43M. Dedicated climate essay ceiling low.
+- Simon Clark 755K, usual new long-form about 112K, climate progress outlier 3.24M Feb 2025, politics/personality hook.
+- Climate Town 734K, typical long-form 915-943K, exception, comedy policy personality, about 0.7 videos/month.
+- Kurzgesagt climate: Can YOU Fix Climate Change 14.3M, We WILL Fix 12.3M, Who Is Responsible 11.7M, old mega-channel systemic framing, not a new-channel benchmark.
+- MetaBallStudios 1.98M, median recent mixed 949K, typical Short only about 44K, Earth Depth long 4.76M, Tsunamis 29.68M outlier. Scale needs long escalation.
+- Nature tour channels weak median: Nature Relaxation Films 1.09M subs median last 30 6.1K; Iceland FPV median 13.2K, volcano outlier 353K. Pure glide is ambient/search, not discovery.
+- Science Shorts median 30.3K, outdoors/nature Short median 25.2K, videos 28-120 days old (TrendReport Dec 14, 2026). Zack D nature examples 2.3-4.6M, below his 3.49M median, seal-gut parka mechanism outlier 10.3M.
+
+### Topic outliers
+NOVA Arctic Sinkholes permafrost documentary 11.58M Feb 2, 2022. AsapSCIENCE AMOC cold blob 2.56M by Dec 24, 2026, published Nov 12, 2026. Vox Thwaites doomsday glacier 5.73M Jul 2020. MinuteEarth Why Do Rivers Curve 9.4M lifetime, wildfire fighting makes worse 1.35M. Atlas Sahara 566K recent, green Sahara older 2.4M. Lesson: mystery, danger, counterintuitive mechanism, simple visual question. Scenery alone does not break out.
+
+### Money, saturation, political risk
+Education/science long-form RPM median $10.22, middle half $2.31-19.50, AIR Media-Tech 300 channels May 2025-May 2026, small science sample, directional. Other models $3-9 science/outdoor long, Shorts $0.07-0.20, US Shorts $0.328. Sponsor CPM education/science $20-35 per 1k typical views, sponsors Brilliant, Nebula, Planet Wild, Ground News, learning apps. Pure climate sponsors smaller/mission aligned.
+Saturation high at top, stagnant middle, flat subs Atlas/Geography Now/MinuteEarth/Real Science Dec 2026, AI faceless nature flooding. Political risk: consensus earth science monetizable, policy/capitalism/net-zero framing polarizes and sponsor risk. Physical geography lower risk than climate lecture. Overstated tipping point claims invite correction, cite NASA/NOAA/IPCC/USGS, state uncertainty.
+
+### Honest ratings
+Environmental median is below industry. Dedicated climate/geography typical 46K-440K, about 3x to 28x below Practical Engineering 1.30M median. Realistic new channel after traction: median 50-250K long-form, good breakout 500K-2M, rare 3M+, 10M+ needs mega general science scale. Shorts typical science 30K median, breakout needs mechanism hook in frame 1, crater collapse, breath freeze, aurora burst, not establishing glide. Advantage is margin and evergreen: high RPM, sponsor trust, search topics rivers/volcano/Sahara, reuse Siberia assets. It is not a volume play vs body Shorts.
+
+### Mixed account strategy, one account multiple pillars
+Yes, one account, if one promise: how the planet and the systems built on it actually work. Evidence: Wendover logistics/geography/geopolitics median 1.1M, Practical Engineering built environment at nature/industry interface median 1.30M, Veritasium/Kurzgesagt general science, Half as Interesting split separate because length/promise differed, not topic. Pillars: 1 industry systems, shipping/oil/grid/sulfur, 2 earth systems, permafrost/rivers/ocean/glacier, 3 everyday hidden mechanism. Same visual grammar, narration, hook, payoff. Cinematic tour is B-roll and cold open inside explainer, never standalone promise. Shorts 25-40% of uploads, long-form carries revenue. Rotation survivable because feed tests each video cold and viewers subscribe to promise/format.
+
+Mohamed involvement low: pick topic, approve final, grid expert check only. Spotty researches primary sources, script, scene, narration. Siberia assets reuse: taiga, tundra, frozen river ice shader, Lena pillars, aurora, snow, fog, god rays, camera spline.
+
+### Top 30 environmental topics ranked
+| # | Topic | Hook first 2s | Visual / Siberia reuse | Risk |
+|---|---|---|---|---|
+| 1 | Siberia ground exploding, permafrost methane crater | This ground exploded. No bomb. | Tundra mound cracks, crater, methane bubbles, reuse tundra/snow | Medium, cite mechanism uncertainty |
+| 2 | Batagaika crater eating itself, Yakutia | This crater grows every year and will not stop. | Lena pillars/taiga, thaw slump walls retreat | Low |
+| 3 | Permafrost carbon, twice atmosphere | Frozen dirt holds twice the carbon in the air. | Cross-section tundra, carbon counter, thaw | Medium |
+| 4 | Lena Pillars, river carved stone towers | A river carved a city of stone in Siberia. | Direct reuse pillars, frozen river glide | Low |
+| 5 | Aurora, solar wind hits magnetic shield | The sky is glowing because Earth is being hit. | Direct aurora, magnetosphere lines | Low |
+| 6 | Why rivers curve | Rivers curve because straight is unstable. | Aerial meander morph, cut bank point bar | Low, 9.4M comp |
+| 7 | AMOC cold blob, ocean conveyor | One cold spot in the Atlantic is a warning light. | Globe currents, sinking water, Greenland melt | Medium, uncertainty |
+| 8 | Thwaites doomsday glacier | One glacier holds back a continent of ice. | Ice shelf, grounding line retreat, sea level | Medium |
+| 9 | Wildfire smoke travels continent | Canada smoke turned New York orange. How? | Forest fire plume, jet stream map | Low |
+| 10 | Zombie fire under snow | Fire can burn under snow all winter. | Tundra snow, peat smoulder cross-section | Low |
+| 11 | Tundra carbon flip, sink to source | The tundra used to store carbon. Now it leaks. | Taiga/tundra seasons, CO2 arrows | Medium |
+| 12 | Methane bubbles under frozen lake | Light a frozen lake on fire. | Direct frozen river ice bubbles, flame | Medium, safety framing |
+| 13 | Green Sahara, lost rivers | The Sahara was green, with rivers and hippos. | Desert morph green, river channels | Low, proven comp |
+| 14 | Amazon flying river | The rainforest makes its own rain river in sky. | Canopy vapor plume across continent | Low |
+| 15 | Rainforest cleared, rain stops | Cut the forest, lose the rain. | Canopy to pasture, cloud collapse | Medium |
+| 16 | Volcano lightning / ash plume | Volcanoes make their own lightning. | Cone, ash column, charge separation | Low |
+| 17 | Glacier calving / icefall | A glacier is a river that moves in collapses. | Ice front, crevasses, calving | Low |
+| 18 | Desert oasis / aquifer | An oasis is a leak from underground water. | Dunes cross-section, aquifer | Low |
+| 19 | Ocean gyre plastic / currents | The ocean has five giant whirlpools. | Globe gyres, debris accumulation | Medium |
+| 20 | El Nino Pacific flip | Warm water sloshes across Pacific and changes weather. | Pacific heat map, trade winds | Low |
+| 21 | Jet stream wavy weather | A wavy river of air decides your winter. | Globe jet stream, cold plunge | Low |
+| 22 | Siberian cold, Yakutsk breath freeze | Your breath turns to ice here. | Direct taiga/tundra, breath crystals, town | Low |
+| 23 | Taiga, largest forest on Earth | One forest wraps halfway around planet. | Direct taiga glide, map belt | Low |
+| 24 | River delta / Mississippi land loss | A river builds land, then we starved it. | Delta sediment, levees, coast retreat | Medium |
+| 25 | Wetland carbon / mangrove | Muddy swamps store carbon better than forest. | Mangrove roots, blue carbon cross-section | Low |
+| 26 | Coral bleaching heat | Coral turns white when it evicts its tenant. | Reef, algae expulsion, temperature | Medium |
+| 27 | Dust Sahara fertilizes Amazon | Amazon rainforest eats African dust. | Dust plume Atlantic, phosphorus | Low |
+| 28 | Earth magnetic poles flip | Compasses will not always point north. | Magnetosphere, pole wander | Low |
+| 29 | Sinkhole / karst collapse | Ground can vanish overnight. | Limestone cave collapse | Low |
+| 30 | Ice age / Milankovitch cycles | Earth orbit wobbles, ice ages follow. | Orbit tilt, ice sheet advance | Low |
+
+First environmental slate: Siberia exploding ground, Batagaika, Lena Pillars tour-mechanism, aurora shield, frozen lake methane, rivers curve. Each Short frame 1 payoff, then long-form expansion winners.
+Sources: https://vidiq.com/youtube-stats/channel/@minuteearth/videos/ https://vidiq.com/youtube-stats/channel/@atlaspro1/videos/ https://vidiq.com/youtube-stats/channel/@realscience/videos/ https://vidiq.com/youtube-stats/channel/@ourchangingclimate/ https://trendreport.com/intelligence/youtube-science/how-many-views-do-science-videos-get/ https://air.io/en/air-data-findings/which-youtube-niche-makes-the-most-money-in-2026-ranked-by-real-rpm-and-cpm https://sponsorbloom.com/guides/youtube-sponsorship-rates/ https://othernetworks.org/Arctic_Sinkholes_I_Full_Documentary_I_NOVA_I_PBS https://trari.com/en/v/asapscience-583746/
