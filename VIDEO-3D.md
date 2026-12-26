@@ -1,5 +1,5 @@
 # VIDEO-3D.md — Spotty playbook for light, automatable, impressive 3D explainer videos
-Owner: Mohamed. Status: draft playbook, merge Patch half, dedupe. Proposed GitHub placement: SpottyBlock/rawdah root VIDEO-3D.md alongside MARKETING.md/AGENTS.md OR separate private repo spotty-video-3d if not Rawdah-specific. **No push without Mohamed exact yes.**
+Owner: Mohamed. Status: draft playbook, merge Patch half, dedupe. GitHub home: private SpottyBlock/video-3d, separate from Rawdah. Mohamed approved Dec 26, 2026.
 
 ## 1. Principle
 Quick and dirty, still really good looking. Code is picture: exact text/numbers, deterministic seekTo(t), no diffusion video hallucination. AI imagery only textures/skybox/backdrop. Cinematic atmosphere + real camera glide up/down + parallax beats 4K.
