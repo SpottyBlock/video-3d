@@ -1,5 +1,5 @@
 # Deep scrape: light automatable impressive 3D explainer video
-2026-12-26. Beyond github-3d-video-repos.md. Sources catalogued: 124 (dedupe by canonical repo; forks/aliases noted, not double counted as engines).
+2026-12-26. Beyond github-3d-video-repos.md. Sources catalogued: 149 merged (Spotty 124 + Patch 25 net-new; Patch audited 52, 27 overlaps deduped as enrichment, not double-counted). Forks/aliases noted, not double counted as engines.
 
 ## Top new finds
 1. **heygen-com/hyperframes** https://github.com/heygen-com/hyperframes Apache-2.0, HTML/CSS/JS seekable timelines, headless Chrome+FFmpeg, agent skills, lint/snapshot/render. Biggest miss in first report. Plain HTML beats React for agent authoring; no Remotion licence threshold. Audit skills, hosted Studio is commercial upsell, framework free.
@@ -181,3 +181,12 @@ No untrusted code run. Cloned read-only small MIT/CC0: paperwork, ink3d-shorts, 
 - MechBitLabs GPU
 - What's The Behind GPU
 
+
+## Patch half merged (Dec 26, 2026)
+Patch scope: Remotion/Motion Canvas/Manim/Revideo templates, explainer generators, shader/glow/post, captions/voice sync, assets. Method web search/read only, no installs, no untrusted runs, no push by Patch. Counts picture verified: 52 sources, A engines/templates 18, B generators 8, C 3D/glow/post 10, D captions/voice 9, E assets 7; licence-clean core about 34, flagged 18 (paid/AGPL/GPL/NC/no-licence/stale/promo).
+
+Patch picks: Revideo (MIT) or Motion Canvas via Canvas Commons fork (MIT, Motion Canvas dormant) + Three.js/R3F/drei + pmndrs/postprocessing Bloom for cinematic glide/glow; Kokoro-82M (Apache-2.0) + WhisperX (BSD-2, skip diarization/HF token) for voice/captions; Poly Haven/ambientCG/Kenney CC0 assets first. Remotion only if team 3 or fewer or licence paid. ManimCE + manim-voiceover for math only. Blender EEVEE headless for hero CGI only.
+
+Dedupe: 27 Patch entries overlapped Spotty catalog (Remotion, Motion Canvas, ManimCE, Revideo, HyperFrames, Three/R3F/drei/postprocessing, GSAP, Theatre, Shadertoy, Kokoro, faster-whisper, whisper.cpp, Edge TTS, Poly Haven, ambientCG, Kenney, Quaternius, Blender, SwiftClip, Code Hike, Remotion TikTok captions, Motion Canvas examples, Manim gallery, etc.) and were merged as licence/activity/headless enrichment. Net-new 25 added to VIDEO-3D.md Section 5: 8 engines/templates, 8 generators, 2 glow/post, 5 voice/captions, 2 assets. Merged total 149.
+
+Licence flags to keep: Remotion paid above 3 people, template MIT does not remove it; Shadertoy CC BY-NC-SA per shader; Piper GPL/per-voice; MoneyPrinterV2 AGPL + upload ToS risk; SamurAIGPT/revideo no LICENSE, exclude; XTTS-v2/F5-TTS non-commercial weights, exclude; GSAP not MIT; Theatre Studio AGPL; Revideo slow maintenance + PostHog telemetry check; Motion Canvas dormant, Canvas Commons fork path; stable-ts archived; Quaternius/Poly Pizza/Sketchfab per-asset; RenderComp/@apptrix promo audit; delorenj/revideo-examples licence unstated. Re-verify LICENSE at pin time.
